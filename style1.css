@@ -1,0 +1,122 @@
+/* Background Gradient */
+.background {
+  background: linear-gradient(135deg, #ffe6f0, #ffb3c6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  animation: bgFade 3s ease infinite alternate;
+}
+
+/* Background animation */
+@keyframes bgFade {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+.background {
+  background-size: 200% 200%;
+}
+
+/* Info button top-right */
+.info-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #fff;
+  color: #ff4d6d;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, background 0.2s;
+}
+.info-button:hover {
+  transform: scale(1.1);
+  background: #ffedf2;
+}
+
+/* Popup Card */
+.app-card {
+  position: relative;
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  padding: 30px 20px 20px 20px;
+  text-align: center;
+  animation: popIn 0.5s ease;
+}
+
+/* Popup animation */
+@keyframes popIn {
+  0% {transform: scale(0.7); opacity: 0;}
+  100% {transform: scale(1); opacity: 1;}
+}
+
+/* Title Banner */
+.title-banner {
+  display: inline-block;
+  background: #ffb3c6;
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 8px 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  animation: slideDown 0.4s ease;
+}
+
+/* Banner animation */
+@keyframes slideDown {
+  0% {transform: translateY(-20px); opacity: 0;}
+  100% {transform: translateY(0); opacity: 1;}
+}
+
+/* Scrollable About Content */
+.about-content {
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+  text-align: left;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  background: #fff0f5;
+  border: 1px solid #ffb3c6;
+}
+
+/* Scrollbar styling (mobile friendly) */
+.about-content::-webkit-scrollbar {
+  width: 6px;
+}
+.about-content::-webkit-scrollbar-thumb {
+  background: #ff4d6d;
+  border-radius: 3px;
+}
+
+/* Back Button */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d6d;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+.btn:hover {
+  transform: scale(1.05);
+  background: #ff6f85;
+}
+

@@ -1,0 +1,132 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+/* Background */
+.background {
+  background: linear-gradient(135deg, #ffe6f0, #ffb3c6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+}
+
+/* Info button top-right on background */
+.info-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #fff;
+  color: #ff4d6d;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.info-button:hover {
+  transform: scale(1.1);
+  background: #ffedf2;
+}
+
+/* Popup Card */
+.app-card {
+  position: relative;
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  padding: 30px 20px 20px 20px;
+  text-align: center;
+}
+
+/* Popup title style */
+.popup-title {
+  font-size: 20px;             /* size of title */
+  font-weight: 600;            /* bold text */
+  margin-bottom: 15px;         /* space below title */
+  color: #ff4d6d;              /* matching your card colors */
+  border-bottom: 2px solid #ffb3c6;  /* optional underline */
+  padding-bottom: 5px;         /* spacing between text and line */
+}
+
+/* Title banner inside popup */
+.title-banner {
+  display: inline-block;          /* fits text width */
+  background: #ffb3c6;            /* light pink background */
+  color: #fff;                    /* text color */
+  font-weight: 600;
+  font-size: 30px;
+  padding: 8px 15px;              /* top-bottom, left-right */
+  border-radius: 15px;            /* rounded edges */
+  margin-bottom: 20px;            /* space below banner */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Pickup line text */
+#line {
+  font-size: 18px;
+  margin-bottom: 20px;
+  min-height: 50px;
+  transition: all 0.3s ease;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d6d;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #ff6f85;
+}
+
+/* Scrollable list */
+.all-lines {
+  display: none;
+  margin-top: 20px;
+  max-height: 200px;
+  overflow-y: scroll;
+  padding: 10px;
+  border: 1px solid #ff4d6d;
+  border-radius: 10px;
+  background: #fff0f5;
+}
+
+.all-lines p {
+  margin: 5px 0;
+  padding: 5px;
+  border-bottom: 1px solid #ffc0cb;
+  font-size: 16px;
+}

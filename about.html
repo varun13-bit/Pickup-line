@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Background gradient with animation */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+    }
+    .background {
+      background: linear-gradient(135deg, #ffe6f0, #ffb3c6);
+      background-size: 200% 200%;
+      animation: bgFade 6s ease infinite alternate;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      position: relative;
+    }
+    @keyframes bgFade {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    /* Info / 3-dot button top-right */
+    .info-button {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: #fff;
+      color: #ff4d6d;
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .info-button:hover {
+      transform: scale(1.1);
+      background: #ffedf2;
+    }
+
+    /* Popup Card */
+    .app-card {
+      background: #fff;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+      padding: 25px 20px 20px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      animation: popIn 0.5s ease;
+    }
+    @keyframes popIn {
+      0% {transform: scale(0.7); opacity: 0;}
+      100% {transform: scale(1); opacity: 1;}
+    }
+
+    /* Title Banner */
+    .title-banner {
+      display: inline-block;
+      background: #ffb3c6;
+      color: #fff;
+      font-weight: 600;
+      font-size: 18px;
+      padding: 10px 15px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      animation: slideDown 0.4s ease;
+    }
+    @keyframes slideDown {
+      0% {transform: translateY(-20px); opacity: 0;}
+      100% {transform: translateY(0); opacity: 1;}
+    }
+
+    /* Scrollable About content */
+    .about-content {
+      max-height: 300px;
+      overflow-y: auto;
+      padding: 0 10px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+    }
+    .about-text {
+      width: 100%;
+      text-align: center;
+    }
+    .about-text p {
+      margin: 12px 0;
+      line-height: 1.6;
+    }
+
+    /* Scrollbar styling */
+    .about-content::-webkit-scrollbar {
+      width: 6px;
+    }
+    .about-content::-webkit-scrollbar-thumb {
+      background: #ff4d6d;
+      border-radius: 3px;
+    }
+
+    /* Back Button */
+    .btn {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 10px;
+      background: #ff4d6d;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: #ff6f85;
+    }
+  </style>
+</head>
+<body>
+
+<div class="background">
+
+  <!-- Top-right 3-dot button -->
+  <div class="info-button" id="infoButton">⋮</div>
+
+  <!-- Centered popup card -->
+  <div class="app-card">
+
+    <!-- Title Banner -->
+    <div class="title-banner">💡 About This App</div>
+
+    <!-- Scrollable About content -->
+    <div class="about-content">
+      <div class="about-text">
+        <p>This app is designed for <strong>content creators, social connectors, and anyone looking to break the ice with style</strong>.</p>
+        <p>Whether you’re chatting on Omegle, creating videos, or just want to impress someone, these pickup lines are <strong>crafted to spark fun, confidence, and creativity</strong>.</p>
+        <p>With <strong>1,000+ carefully curated pickup lines</strong>, you’ll always have something new to say — from funny and flirty, to clever and bold.</p>
+        <p>The lines are organized to help you <strong>connect, entertain, and charm</strong> effortlessly.</p>
+        <p><strong>Our mission:</strong> To empower everyone to <strong>connect, charm, and entertain</strong> with humor and style.</p>
+        <p>Made with ❤️ by <strong>Varun</strong></p>
+      </div>
+    </div>
+
+    <!-- Back Button -->
+    <button onclick="goBack()" class="btn">Go Back</button>
+  </div>
+</div>
+
+<script>
+  function goBack() {
+    window.history.back();
+  }
+
+  // Optional: Info button click functionality
+  const infoBtn = document.getElementById('infoButton');
+  infoBtn.addEventListener('click', ()=>{
+    alert('Click Go back below'); // replace with actual action if needed
+  });
+</script>
+
+</body>
+</html>

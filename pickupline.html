@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pickup Lines 💘</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background">
+
+  <!-- Top-right info / 3-dot button on background -->
+  <div class="info-button" id="infoButton">⋮</div>
+
+  <!-- Centered Popup App -->
+  <div class="app-card">
+    
+    <!-- Title Banner -->
+<div class="title-banner">
+  💘 Pickup Line
+</div>
+   
+    <!-- Pickup line display -->
+    <p id="line" class="line-text">Click "Next" 😏</p>
+
+    <!-- Buttons -->
+    <div class="button-group">
+      <button onclick="newLine()" class="btn">Next Line</button>
+      <button onclick="copyLine()" class="btn">Copy</button>
+      <button onclick="viewAll()" class="btn">View All</button>
+    </div>
+
+    <!-- Scrollable list -->
+    <div id="allLinesContainer" class="all-lines"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
